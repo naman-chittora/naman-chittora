@@ -1,4 +1,4 @@
-# 💫 About Me
+#  About Me
 
 Hi, I’m **Naman Chittora** 👋 I build full-stack apps and work on embedded systems.
 
