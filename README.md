@@ -2,7 +2,7 @@
 
 Hi, I’m **Naman Chittora** 👋 I build full-stack apps and work on embedded systems.
 
-🎓 I study Electronics and Communication Engineering at **LNMIIT, Jaipur**.  
+🎓 ECE undergrad at **LNMIIT, Jaipur**.  
 💻 I built [FitPulse AI](https://fit-pulse-ai-eight.vercel.app/) to help people plan workouts and log them in English or Hinglish.  
 📡 I worked on the Raspberry Pi backend for [MediTrack](https://github.com/skools-here/MediTrack), a wearable health monitor.  
 🛰️ At **SpaceLab UFSC**, I evaluated FPGA boards for a nanosatellite as a research intern.  
@@ -19,5 +19,4 @@ Hi, I’m **Naman Chittora** 👋 I build full-stack apps and work on embedded s
 
 ## 📊 GitHub Stats
 
-![GitHub stats](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=naman-chittora&theme=tokyonight) ![Languages by repository](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=naman-chittora&theme=tokyonight)  
-![Contribution streak](https://streak-stats.demolab.com/?user=naman-chittora&theme=tokyonight&card_width=684)
+![GitHub stats](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=naman-chittora&theme=tokyonight)
